@@ -3,7 +3,7 @@
 
 package:
   name: r-fauxpas
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 741fb28d7d41548e205b03fce24c8799e4a2e7639cf939ad4a727192541de947
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
